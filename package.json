@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-llm-token-budgeter",
+  "version": "1.0.0",
+  "description": "LLM Prompt Token Counter & Multi-Model Cost Estimator",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-llm-token-budgeter": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-llm-token-budgeter"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
